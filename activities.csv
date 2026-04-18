@@ -1,0 +1,11 @@
+ActivityID,LearnerID,Topic,Score,Difficulty,Status
+ACT001,TP001,Variables & Data Types,85,Easy,Completed
+ACT002,TP002,Loops & Iteration,72,Medium,Completed
+ACT003,TP003,Functions & Scope,60,Medium,Completed
+ACT004,TP004,Arrays & Pointers,45,Hard,Completed
+ACT005,TP005,Recursion Basics,88,Medium,Completed
+ACT006,TP006,OOP - Classes,55,Hard,Completed
+ACT007,TP007,Sorting Algorithms,90,Hard,Completed
+ACT008,TP008,Conditionals,78,Easy,Completed
+ACT009,TP009,String Manipulation,65,Medium,Completed
+ACT010,TP010,Linked Lists Intro,50,Hard,Completed
